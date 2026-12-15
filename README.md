@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0d52e0,100:00d4ff&height=280&section=header&text=Felipe%20Gonz%C3%A1lez&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=44&desc=Software%20Developer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Data%20Engineering&descAlignY=63&descAlign=50&descSize=20&descColor=a0c4ff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0d52e0,100:00d4ff&height=280&section=header&text=Felipe%20Gonz%C3%A1lez&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=44&desc=Full%20Stack%20Developer%20%E2%80%A2%20DevSecOps%20%E2%80%A2%20IA%20aplicada&descAlignY=63&descAlign=50&descSize=20&descColor=a0c4ff" width="100%" />
 
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&lines=Clean+Code+%26+SOLID+Principles+%7C+Production-ready+software;Backend+Development+%7C+Java+%C2%B7+Python+%C2%B7+TypeScript;Cybersecurity+mindset+applied+to+every+layer;SDLC+%2B+Scrum+%2F+Agile+%7C+Full+development+lifecycle;Data+Engineering+%7C+Databricks+%C2%B7+Jupyter" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&lines=Ingenier%C3%ADa+de+Sistemas+%C2%B7+USTA+Tunja;Full+Stack+%7C+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+FastAPI;DevSecOps+%7C+Seguridad+en+cada+capa;IAM+%C2%B7+Zero+Trust+%C2%B7+Biometr%C3%ADa;IA+aplicada+a+plataformas+web" alt="Typing" />
 </div>
 
 <br>
@@ -14,6 +14,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-g-143a95357/)
 [![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=icloud&logoColor=white)](mailto:joists-east-1c@icloud.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--7053--1441-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-7053-1441)
 [![Visitas](https://komarev.com/ghpvc/?username=IngeNelsonG&color=0d52e0&style=for-the-badge&label=Visitas)](https://github.com/IngeNelsonG)
 
 </div>
@@ -25,7 +26,7 @@
 <h2 align="center">👨‍💻 Perfil Profesional</h2>
 
 <p align="center">
-Soy un desarrollador de software con enfoque en <b>arquitectura limpia</b>, <b>seguridad informática</b> y <b>análisis de datos</b>. Construyo soluciones que no solo funcionan — escalan, se mantienen y resisten el tiempo.
+Estudiante de <b>Ingeniería de Sistemas</b> en la Universidad Santo Tomás, Seccional Tunja. Desarrollador <b>full stack</b> con enfoque en <b>seguridad de aplicaciones (DevSecOps)</b>, <b>gestión de identidades (IAM, Zero Trust, biometría)</b> e <b>IA aplicada</b>. Construyo soluciones que no solo funcionan — escalan, se mantienen y resisten el tiempo.
 </p>
 
 <p align="center">
@@ -60,6 +61,41 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 </td>
 </tr>
 </table>
+
+---
+
+<h2 align="center">🏆 Logros y participación</h2>
+
+<div align="center">
+
+| | |
+| :--- | :--- |
+| 🎤 **Ponente — II Congreso Internacional CI3S Colombia 2026** (Cumbre 5.0, Tunja) | [IAM Zero Trust](https://view.pok.tech/c/baca1a39-d9ea-4065-89a8-1c1dc041fe2b) · [SaaS CMS con RAG y Márkov](https://view.pok.tech/c/219faf3b-8db9-49ba-b332-7b08cb175ca4) |
+| 🧾 **Pósteres — CI3S 2026** | [Biometría facial 3D](https://view.pok.tech/c/9e99eba8-e60e-4249-9314-8a334ea49e80) · [SaaS multipaís con IA](https://view.pok.tech/c/c13d6d15-1ad8-4b76-8897-5f6ebed8ecf5) |
+| 🎤 **Ponente — IX Congreso Internacional de Investigación TEINCO 2026** (Bogotá) | Plataforma web empresarial y fintech |
+| 🥇 **Reconocimientos FARO e INNOVARE — Excelencia Tomasina** (USTA, 2026) | Diploma de la Facultad de Ingeniería de Sistemas |
+| 💻 **Hackatones 2026** | NASA Space Apps · IBM Bob 2.0 · AMD Developer Hackathon ACT III · CODEFEST AD ASTRA |
+| 👨‍🏫 **Monitor académico** — Facultad de Ingeniería de Sistemas | 2025 – 2026 |
+
+</div>
+
+---
+
+<h2 align="center">🚀 Proyectos destacados</h2>
+
+<div align="center">
+
+| Proyecto | Qué hace | Stack |
+| :--- | :--- | :--- |
+| [**Ember** (NASA Space Apps)](https://github.com/IngeNelsonG/NASA_CHALLENGE_2026) | Une 26 años de registros de incendios MODIS/VIIRS y genera alertas tempranas · [nasaspace.site](https://nasaspace.site) | Python · CI/CD |
+| [**HUSRT**](https://github.com/IngeNelsonG/Proyecto_Facial_HUSRT) | Control de acceso biométrico con reconocimiento facial y prueba de vida | FastAPI · InsightFace · OpenCV |
+| [**Colombia Comparte**](https://github.com/IngeNelsonG/colombia-comparte-dashboard) | Simulación de cadenas de Márkov y Monte Carlo del recorrido de usuarios | React · FastAPI · Pandas |
+| [**API Facturación DIAN**](https://github.com/IngeNelsonG/API-FACTURACION) | Facturación electrónica para personas naturales con JWT | Flask · PostgreSQL · React |
+| [**CodeArchaeologist**](https://github.com/IngeNelsonG/CodeArchaeologist-AI-x-BOB-2.0) | Auditoría de código legado y migración Strangler Fig con IA | IBM Bob · FastAPI · Docker |
+
+</div>
+
+<br>
 
 ---
 
@@ -120,6 +156,8 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 <h3>Backend & APIs</h3>
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservicios-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -128,6 +166,8 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 <h3>Data & Analytics</h3>
 
@@ -146,31 +186,11 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 
 <h3>Frontend</h3>
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-<h2 align="center">📈 GitHub Analytics</h2>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=IngeNelsonG&theme=darkhub&no-bg=true&no-frame=true&margin-w=12&column=7" alt="Trofeos" width="100%" />
-
-<br><br>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IngeNelsonG&bg_color=0D1117&color=00d4ff&line=0d52e0&point=ffffff&area=true&hide_border=true&custom_title=Historial%20de%20Contribuciones" width="100%" alt="Activity Graph" />
-
-<br><br>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="90%">
-  </picture>
 
 </div>
 
@@ -182,7 +202,7 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 
 | Área | Estado |
 | :---: | :---: |
-| Arquitectura de Microservicios con Java / Spring Boot | ✅ Aplicado en proyectos |
+| Arquitectura de Microservicios con Java / Spring Boot | 🔄 En formación |
 | Data Pipelines con Databricks & Python | ✅ Experiencia activa |
 | Seguridad aplicada — OWASP, análisis de vulnerabilidades | ✅ En práctica |
 | Orquestación de contenedores — Kubernetes | 🔄 En progreso |
@@ -197,7 +217,7 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 
 ### 💬 ¿Tienes un proyecto retador? Hablemos.
 
-*Busco oportunidades donde la calidad del software, la seguridad y los datos sean prioridad.*
+*Busco oportunidades donde la calidad del software, la seguridad y la IA aplicada sean prioridad.*
 
 <br>
 
