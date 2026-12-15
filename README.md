@@ -44,10 +44,8 @@ Mis ponencias, pósteres y la información académica completa están en ORCID y
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/title-stack-light.svg"><img alt="03 Stack" src="./assets/title-stack-light.svg" width="100%"></picture>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img alt="Python, TypeScript, JavaScript, Java, React, Vite, FastAPI, Flask, Node.js, Express, PostgreSQL, MongoDB, MySQL, SQLite, Docker, GitHub Actions, Linux y Git" src="./assets/stack-light.svg" width="72%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img alt="Stack por categorías: Rust, Python, TypeScript, JavaScript, Java; React, Vite, Tailwind, Three.js, D3, Astro; FastAPI, Flask, Spring Boot, Node.js, Express, WebAssembly, Cloudflare Workers; PostgreSQL, MySQL, MongoDB, SQLite, Redis, Supabase; Docker, GitHub Actions, Nginx, Cloudflare, Vercel, Netlify, Maven, Linux, Git. Seguridad en el pipeline con Semgrep, Trivy, CodeQL, Gitleaks, OWASP ZAP, Bandit y pip-audit." src="./assets/stack-light.svg" width="100%"></picture>
 </p>
-
-<p align="center"><samp>seguridad &nbsp;owasp top 10 · iam · zero trust · biometría</samp><br><samp>aprendiendo &nbsp;spring boot · kubernetes · aws</samp></p>
 
 <br>
 
