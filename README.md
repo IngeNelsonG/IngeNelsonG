@@ -68,7 +68,7 @@ Mi trabajo está guiado por principios sólidos de ingeniería: <b>Clean Code</b
 
 <div align="center">
 
-| | |
+| Logro | Detalle |
 | :--- | :--- |
 | 🎤 **Ponente — II Congreso Internacional CI3S Colombia 2026** (Cumbre 5.0, Tunja) | [IAM Zero Trust](https://view.pok.tech/c/baca1a39-d9ea-4065-89a8-1c1dc041fe2b) · [SaaS CMS con RAG y Márkov](https://view.pok.tech/c/219faf3b-8db9-49ba-b332-7b08cb175ca4) |
 | 🧾 **Pósteres — CI3S 2026** | [Biometría facial 3D](https://view.pok.tech/c/9e99eba8-e60e-4249-9314-8a334ea49e80) · [SaaS multipaís con IA](https://view.pok.tech/c/c13d6d15-1ad8-4b76-8897-5f6ebed8ecf5) |
