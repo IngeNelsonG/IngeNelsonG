@@ -4,13 +4,13 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-    .l { opacity: 0; animation: in .5s ease-out forwards; }
-    .l1 { animation-delay: .4s; } .l2 { animation-delay: 1.1s; } .l3 { animation-delay: 1.7s; }
-    .l4 { animation-delay: 2.2s; } .l5 { animation-delay: 2.8s; }
-    .cur { animation: blink 1.1s steps(1) infinite; animation-delay: 2.8s; }
-    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-    @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .l { opacity: 1; animation: none; } .cur { animation: none; } }
+    .ring { animation: draw 1.4s cubic-bezier(.4,0,.2,1) forwards; }
+    .wave { transform-box: fill-box; transform-origin: center; opacity: 0; animation: wave 5s ease-out 1.6s infinite; }
+    .core { transform-box: fill-box; transform-origin: center; animation: core 5s ease-in-out 1.6s infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes wave { 0% { transform: scale(.1); opacity: .9; } 80% { opacity: 0; } 100% { transform: scale(1); opacity: 0; } }
+    @keyframes core { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { .ring { stroke-dashoffset: 0 !important; animation: none; } .wave { display: none; } .core { animation: none; } }
   </style>
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#d0d7de"/></pattern>
@@ -31,16 +31,13 @@
   <text x="64" y="286" class="mono" font-size="16.5" fill="#59636e">Full Stack · DevSecOps · IA aplicada</text>
   <text x="64" y="316" class="mono" font-size="16.5" fill="#818b98">Ingeniería de Sistemas · USTA Tunja, Colombia</text>
 
-  <g transform="translate(700 92)">
-    <rect width="436" height="196" rx="12" fill="#ffffff" stroke="#d8dee4" stroke-width="1.2"/>
-    <circle cx="22" cy="22" r="5" fill="#d8dee4"/><circle cx="40" cy="22" r="5" fill="#d8dee4"/><circle cx="58" cy="22" r="5" fill="#d8dee4"/>
-    <text x="418" y="27" class="mono" font-size="12" fill="#818b98" text-anchor="end">iam · zero-trust</text>
-    <g class="mono" font-size="15.5">
-      <text x="22" y="66" class="l l1" fill="#1f2328"><tspan fill="#bc4c00">$</tspan> auth --method face-3d --policy zero-trust</text>
-      <text x="22" y="98" class="l l2" fill="#59636e"><tspan fill="#bc4c00">✓</tspan> liveness   <tspan fill="#bc4c00">✓</tspan> dispositivo   <tspan fill="#bc4c00">✓</tspan> contexto</text>
-      <text x="22" y="126" class="l l3" fill="#59636e"><tspan fill="#bc4c00">✓</tspan> mínimo privilegio · sesión 15 min</text>
-      <text x="22" y="154" class="l l4" fill="#818b98">→ auditoría registrada</text>
-      <text x="22" y="180" class="l l5" fill="#1f2328">acceso concedido <tspan class="cur" fill="#bc4c00">▍</tspan></text>
-    </g>
+  <g>
+        <rect x="900" y="160" width="60" height="60" rx="8.4" fill="none" stroke="#d8dee4" stroke-width="1.4" class="ring" style="stroke-dasharray:240;stroke-dashoffset:240;animation-delay:0.15s"/>
+    <rect x="872" y="132" width="116" height="116" rx="16.2" fill="none" stroke="#d8dee4" stroke-width="1.4" class="ring" style="stroke-dasharray:464;stroke-dashoffset:464;animation-delay:0.33s"/>
+    <rect x="844" y="104" width="172" height="172" rx="24.1" fill="none" stroke="#d8dee4" stroke-width="1.4" class="ring" style="stroke-dasharray:688;stroke-dashoffset:688;animation-delay:0.51s"/>
+    <rect x="816" y="76" width="228" height="228" rx="31.9" fill="none" stroke="#d8dee4" stroke-width="1.4" class="ring" style="stroke-dasharray:912;stroke-dashoffset:912;animation-delay:0.69s"/>
+    <rect x="788" y="48" width="284" height="284" rx="39.8" fill="none" stroke="#d8dee4" stroke-width="1.4" class="ring" style="stroke-dasharray:1136;stroke-dashoffset:1136;animation-delay:0.87s"/>
+    <rect x="788" y="48" width="284" height="284" rx="40" fill="none" stroke="#bc4c00" stroke-width="1.6" class="wave"/>
+    <rect x="919" y="179" width="22" height="22" rx="6" fill="#bc4c00" class="core"/>
   </g>
 </svg>

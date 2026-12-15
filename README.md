@@ -11,8 +11,6 @@
 
 Estudiante de Ingeniería de Sistemas en la Universidad Santo Tomás, Seccional Tunja. Construyo aplicaciones web completas, del modelo de datos a la interfaz, y me ocupo de que sean seguras desde el diseño: autenticación, control de acceso y la cadena de despliegue. Me interesan la gestión de identidades (IAM) bajo Zero Trust, la biometría y la IA aplicada a productos reales.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="5 ponencias y pósteres en congresos internacionales, 4 hackatones en 2026, 2 reconocimientos a la Excelencia Tomasina y 4 semestres como monitor académico" src="./assets/stats-light.svg" width="100%"></picture>
-
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-proyectos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/title-proyectos-light.svg"><img alt="01 Proyectos" src="./assets/title-proyectos-light.svg" width="100%"></picture>
@@ -34,23 +32,12 @@ Estudiante de Ingeniería de Sistemas en la Universidad Santo Tomás, Seccional 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-investigacion-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/title-investigacion-light.svg"><img alt="02 Investigación" src="./assets/title-investigacion-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg"><img alt="Línea de tiempo 2026: CI3S en Tunja (2 ponencias y 2 pósteres), CODEFEST AD ASTRA, ponencia en TEINCO Bogotá, diploma de la Facultad y reconocimientos FARO e INNOVARE" src="./assets/timeline-light.svg" width="100%"></picture>
+Mis ponencias, pósteres y la información académica completa están en ORCID y CvLAC.
 
-<details>
-<summary><b>Ver ponencias, pósteres y credenciales</b></summary>
-<br>
-
-| Tipo | Trabajo | Evento | |
-| :-- | :-- | :-- | :-- |
-| Ponencia | Plataforma de gestión de identidades y accesos biométricos con arquitectura Zero Trust | II Congreso Internacional CI3S · Tunja | [credencial](https://view.pok.tech/c/baca1a39-d9ea-4065-89a8-1c1dc041fe2b) |
-| Ponencia | SaaS CMS multipaís con modelo RAG y simulación de Markov | CI3S · Tunja | [credencial](https://view.pok.tech/c/219faf3b-8db9-49ba-b332-7b08cb175ca4) |
-| Póster | Autenticación biométrica facial 3D para control de acceso digital | CI3S · Tunja | [credencial](https://view.pok.tech/c/9e99eba8-e60e-4249-9314-8a334ea49e80) |
-| Póster | Plataforma SaaS multipaís con IA y simulación predictiva | CI3S · Tunja | [credencial](https://view.pok.tech/c/c13d6d15-1ad8-4b76-8897-5f6ebed8ecf5) |
-| Ponencia | Plataforma web empresarial y fintech para ecosistemas de innovación | IX Congreso TEINCO · Bogotá | — |
-
-Hackatones 2026: NASA Space Apps, IBM Bob 2.0, AMD Developer Hackathon y CODEFEST AD ASTRA.
-
-</details>
+<p>
+  <a href="https://orcid.org/0009-0009-7053-1441"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-orcid-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-orcid-light.svg"><img alt="ORCID 0009-0009-7053-1441: ponencias, pósteres y afiliaciones" src="./assets/link-orcid-light.svg" width="49%"></picture></a>
+  <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002530207"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-cvlac-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-cvlac-light.svg"><img alt="CvLAC de Minciencias: hoja de vida académica" src="./assets/link-cvlac-light.svg" width="49%"></picture></a>
+</p>
 
 <br>
 
